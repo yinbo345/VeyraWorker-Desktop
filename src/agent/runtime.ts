@@ -272,7 +272,7 @@ function renderIdentityNote(agentName: string, userName: string): string {
   if (!parts.length) {
     parts.push("No custom name is configured for you or the user; use neutral wording.");
   }
-  return `${IDENTITY_PREFIX}\n${parts.join(" ")}\n\nScope: this affects only how you name yourself and address the user. It does not change tool calls, code, paths, or command output.`;
+  return `${IDENTITY_PREFIX}\n${parts.join(" ")}\n\nScope: this affects only how you name yourself and address the user. It does not change tool calls, code, paths, or command output. Never invent or guess the user's name, device, operating system, or location — if it was not stated to you, say you don't know.`;
 }
 
 /**
