@@ -1382,7 +1382,7 @@ export type SessionEntry =
       parentId: string | null;
       timestamp: string;
       /** plugin = context_inject hook 注入（会话日志 schema v2 内向后兼容） */
-      source: "plan" | "file" | "subagent" | "workflow" | "plugin" | "style" | "identity" | "job" | "output-limit";
+      source: "plan" | "file" | "subagent" | "workflow" | "plugin" | "style" | "identity" | "grounding" | "repo-map" | "job" | "output-limit";
       content: string;
     }
   | {
